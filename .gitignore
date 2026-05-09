@@ -1,0 +1,78 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Additional common ignores for Fabric/Gradle Minecraft mod development
+
+# Gradle / wrapper / caches
+/.gradle/
+gradle/wrapper/gradle-wrapper.jar
+loom-cache/
+
+# build artifacts and jars
+*.class
+*.jar
+*.war
+*.ear
+
+# generated sources and outputs
+generated/
+generated-sources/
+
+# local and secret config
+local.properties
+secrets.properties
+*.jks
+*.keystore
+.env
+
+# Minecraft runtime folders (optional but recommended)
+.minecraft/
+.fabric/
+
+# misc
+node_modules/
+npm-debug.log*
+
+# If you generate mixin refmap files and want to keep them, do NOT ignore *.refmap.json
+# Many projects commit the mixin config (e.g. firstmod.mixins.json) and the refmap that
+# runtime expects. Uncomment the next line only if you want to ignore all refmap files:
+# *.refmap.json
+
